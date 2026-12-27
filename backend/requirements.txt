@@ -1,0 +1,18 @@
+# AnikTTS backend — Python 3.12 venv (system python3.14 lacks torch wheels; do not use it)
+fastapi
+uvicorn[standard]
+pydantic>=2
+pydantic-settings
+sqlalchemy>=2
+psutil
+python-multipart
+soundfile
+numpy
+huggingface_hub
+faster-whisper
+# TTS engines
+f5-tts
+chatterbox-tts
+# PyTorch: install the ROCm build explicitly for AMD (see DEVELOPMENT_REPORT.md):
+#   uv pip install torch --index-url https://download.pytorch.org/whl/rocm6.4
+# Plain `pip install torch` pulls a CUDA manylinux build that cannot use AMD GPUs.
